@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "ykkxz.procenciarz.mixin",
+  "plugin": "ykkxz.procenciarz.MixinSelector",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

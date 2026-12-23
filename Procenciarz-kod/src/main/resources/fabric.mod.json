@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "procenciarz",
+  "version": "${version}",
+  "name": "Procenciarz",
+  "description": "",
+  "authors": ["ykkxz"],
+  "icon": "assets/procenciarz/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "modmenu": ["ykkxz.procenciarz.ModMenuEntry"]
+  },
+  "mixins": ["procenciarz.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "java": ">=21",
+    "minecraft": "1.21.x"
+  }
+}
